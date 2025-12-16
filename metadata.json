@@ -1,0 +1,5 @@
+{
+  "name": "Multi-Source Sentiment Analysis",
+  "description": "Multi-model sentiment analysis for stocks and sectors using Gemini Deep Research with Google Search grounding and automated confidence scoring.",
+  "requestFramePermissions": []
+}
